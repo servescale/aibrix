@@ -64,7 +64,3 @@ The Read the Docs build publishes both languages from the same project. English
 is served from the version root, such as `/latest/`, and Chinese is nested at
 `/latest/zh-cn/`. No separate translation project or environment variable is
 required.
-
-## Design documents
-
-- [AIBrix Gateway Discovery Modes](designs/aibrix-gateway-discovery-modes.md): gateway workload discovery, namespace-scoped permissions, deployment configuration, and acceptance criteria.
