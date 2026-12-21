@@ -105,7 +105,7 @@ pytest-asyncio = "^1.1.0"
 pytest-tornasync = "0.6.0.post2"
 pytest-trio = "0.8.0"
 pytest-twisted = "1.14.3"
-twisted = "25.5.0"
+twisted = "26.10.0rc1"
 openai = "^2.32.0"
 
 [build-system]
