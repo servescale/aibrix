@@ -54,7 +54,7 @@
             "@types/node": "^20.10.0",
             "@vitejs/plugin-react-swc": "^3.10.2",
             "tailwindcss": "^4.1.12",
-            "vite": "6.3.5",
+            "vite": "6.4.6",
             "vitest": "^4.1.8"
       },
       "scripts": {
