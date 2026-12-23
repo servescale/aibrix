@@ -99,7 +99,7 @@ transformers = ">=4.38.0"
 [tool.poetry.group.dev.dependencies]
 mypy = "1.11.1"
 ruff = "0.15.16"
-pytest = "^8.3.2"
+pytest = ">=8.3.2,<10.0.0"
 anyio = "4.8.0"
 pytest-asyncio = "^1.1.0"
 pytest-tornasync = "0.6.0.post2"
