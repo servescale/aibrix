@@ -75,7 +75,7 @@ structlog = "^24.4.0"
 pydantic-settings = "^2.6.1"
 PyYAML = "^6.0.1"
 types-PyYAML = "^6.0.12.20240917"
-python-multipart = "^0.0.20"
+python-multipart = ">=0.0.20,<0.0.32"
 tenacity = "^9.0.0"
 # Dependencies required by aibrix.gpu_optimizer (load monitor, visualizer, solver).
 # Optional so aibrix/runtime skips them; install with `pip install aibrix[gpu-optimizer]`.
